@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vedic-frontend",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "/Users/samvid/CodeProjects/vedic-astro-webapp/frontend",
+      "port": 5173
+    }
+  ]
+}
